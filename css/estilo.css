@@ -1,0 +1,248 @@
+/* --- GERAL --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0e0e14;
+    color: #f1f1f1;
+}
+
+/* --- CABEÇALHO E MENU --- */
+.cabecalho {
+    background-color: #ffcc00;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 50px;
+    gap: 70px;
+}
+
+.cabecalho div img {
+    width: 90px;
+    height: 20px;
+}
+
+.menu, .links {
+    display: flex;
+    align-items: center;
+}
+
+.menu {
+    gap: 20px;
+    justify-content: center;
+}
+
+.links {
+    gap: 25px;
+    list-style: none;
+}
+
+.links li {
+    font-weight: bold;
+    color: #0e0e14;
+    cursor: pointer;
+}
+
+.btnAvaliacao {
+    background-color: #c80000;
+    color: #fff;
+    border-radius: 25px;
+    border: none;
+    width: 150px;
+    height: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- BANNER E SEÇÕES DE TEXTO --- */
+.banner, .beneficios, .avaliacao, .personagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.banner, .beneficios {
+    background-color: #12121a;
+}
+
+.tituloBanner, .sobretitu, .titulo-secao, .tituloBeneficios {
+    color: #ffcc00;
+}
+
+.tituloBanner { font-size: 40px; }
+.subTituloBanner { font-size: 25px; color: #cccccc; }
+
+.btnBanner {
+    background-color: #c80000;
+    color: #fff;
+    border-radius: 25px;
+    border: none;
+    width: 200px;
+    height: 30px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.bemVindo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    gap: 80px;
+}
+
+.texto1, .texto2 { width: 50%; }
+.texto1 h4 { color: #ffcc00; }
+
+/* --- SEÇÃO DE PERSONAGENS E FICHA --- */
+.personagen img {
+    width: 300px;
+    height: 500px;
+}
+
+.ficha {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 200px 0 0;
+}
+
+.ficha img { width: 350px; }
+.fichaelen { width: 500px; }
+.ficha p { max-width: 400px; }
+
+/* --- CARDS E TEMPORADAS --- */
+.secao-temporadas {
+    background-color: #1a1a1a;
+    padding: 40px 0;
+}
+
+.titulo-secao {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.fundoBeneficios, .grade-temporadas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.card {
+    background-color: #333;
+    width: 280px;
+    border-radius: 10px;
+    border: 1px solid #444; /* Adicionei uma borda sutil */
+}
+
+.foto-capa {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.conteudo { padding: 15px; }
+
+.nome-temporada {
+    color: #edca00;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.resumo { font-size: 14px; color: #ffffff; }
+
+.beneficio1 img, .beneficio2 img, .beneficio3 img {
+    border-radius: 50%;
+    width: 100px;
+}
+
+/* --- FORMULÁRIO --- */
+.fundoFormulario, .fundoForms {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+}
+
+.fundoFormulario { gap: 350px; }
+
+.formAvaliacao {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.formAvaliacao input {
+    width: 200%;
+    height: 40px;
+    border-radius: 15px;
+    border: 1px solid #cecece;
+    box-shadow: 2px 3px 2px #000;
+}
+
+.btnFormAvaliacao {
+    background-color: #c80000;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    width: 200px;
+    height: 30px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* --- RODAPÉ E EXTRAS --- */
+.rodape {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #ffcc00;
+    color: #0e0e14;
+    padding: 20px 0;
+}
+
+.logoZap {
+    height: 100px;
+    position: fixed;
+    bottom: 20px;
+    right: 10px;
+}
+
+
+.historia{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.historia p{
+    max-width: 350px;}
+.imgcecil{
+    width: 300px;
+    height: 450px;
+}
+.imgatomeve{
+    width: 200px;
+    height: 400px;
+}
+.imgomniman{
+    width: 300px;
+    height: 400px;
+}
+.imginvencible{
+    width: 200px;
+    height: 450px;
+}
+.personagensidentificacoes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    color: #ffcc00;
+}
